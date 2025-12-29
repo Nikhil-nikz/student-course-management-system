@@ -7,7 +7,7 @@ A Spring Boot REST API for managing students and courses with JWT-based authenti
 - JWT authentication
 - Role-based access (ADMIN / USER)
 - Student management
-- Course management
+- Course management only access for ADMIN role
 - Secure REST APIs
 
 ## Tech Stack
